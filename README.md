@@ -48,18 +48,33 @@ The notebook selects columns by position, so keep the same order.
 
 ## How to Run
 
-### 1. Install the prerequisites
+You can run the notebook in Google Colab (nothing to install) or on your own computer.
+
+### Option A: Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dhananjayanethma/basketball-data-analysis-python/blob/main/BasketBall.ipynb)
+
+1. Click the **Open In Colab** badge above and sign in with your Google account. You can also go to [Google Colab](https://colab.research.google.com/), choose **File → Upload notebook** and select `BasketBall.ipynb`.
+2. Open the **Files** panel (folder icon on the left).
+3. Click **Upload to session storage** and select `basketball.csv`.
+4. Run the cells from top to bottom with **Shift + Enter**. See [Known Issues](#known-issues) first.
+
+The libraries used here come preinstalled in Colab. Uploaded files are removed when the session ends, so upload `basketball.csv` again each time. To keep your changes to the notebook, choose **File → Save a copy in Drive**.
+
+### Option B: Run locally
+
+#### 1. Install the prerequisites
 
 Install [Python](https://www.python.org/downloads/) (the notebook was saved with 3.11.3) and [Git](https://git-scm.com/downloads).
 
-### 2. Clone the repository
+#### 2. Clone the repository
 
 ```bash
 git clone https://github.com/dhananjayanethma/basketball-data-analysis-python.git
 cd basketball-data-analysis-python
 ```
 
-### 3. Create and activate a virtual environment
+#### 3. Create and activate a virtual environment
 
 ```bash
 python -m venv .venv
@@ -77,23 +92,23 @@ macOS / Linux:
 source .venv/bin/activate
 ```
 
-### 4. Install the libraries
+#### 4. Install the libraries
 
 ```bash
 pip install pandas numpy matplotlib scikit-learn statsmodels notebook
 ```
 
-### 5. Add the dataset
+#### 5. Add the dataset
 
 Copy `basketball.csv` into the project folder, next to `BasketBall.ipynb`.
 
-### 6. Start Jupyter Notebook
+#### 6. Start Jupyter Notebook
 
 ```bash
 jupyter notebook BasketBall.ipynb
 ```
 
-### 7. Run the cells
+#### 7. Run the cells
 
 Run the cells from top to bottom with **Shift + Enter**. See [Known Issues](#known-issues) first.
 
@@ -146,3 +161,7 @@ From the saved Statsmodels (OLS) output:
 - Jupyter Notebook
 
 ---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
