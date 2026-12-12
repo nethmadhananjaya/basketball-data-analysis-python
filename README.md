@@ -7,7 +7,7 @@ It demonstrates practical usage of **Python data analysis libraries** such as Pa
 
 ## Read the Notebook Without Running It
 
-# 📄 View the notebook with all outputs (PDF)
+📄 View the notebook with all outputs (PDF)
 The PDF shows the code, tables, charts and regression summaries, so you don't need Python or the dataset to read them.
 
 ---
