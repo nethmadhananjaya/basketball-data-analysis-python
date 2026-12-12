@@ -159,9 +159,3 @@ From the saved Statsmodels (OLS) output:
 - Scikit-learn
 - Statsmodels
 - Jupyter Notebook
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
